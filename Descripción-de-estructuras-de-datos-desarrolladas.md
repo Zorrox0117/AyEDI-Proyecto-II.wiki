@@ -1,0 +1,7 @@
+# Estructuras de datos
+
+## Pila
+Una pila permite el acceso a un solo elemento de datos (último elemento insertado), se utiliza la naturaleza LIFO (Last In, First Out) con el método pop() el cual permite tomar y remover un dato de la pila, también se implementa el método peek(), que permite obtener la referencia del último dato ingresado, de manera que no afecta a los datos presentes en la pila. Se trabaja con esta estructura de datos para el almacenamiento temporal de caracteres de una expresión algebraica, el cual facilitará su debida conversión a postfija, también se implementa para el almacenamiento temporal de nodos que conforman el árbol de expresión, que facilita tanto su creación como su recorrido o evaluación. 
+
+## Árbol de expresión 
+Un árbol de expresión es un árbol binario en particular, el cual es una estructura de datos jerárquica que se caracteriza porque cada nodo hoja del árbol contiene un operando, tanto así que sus nodos internos son operadores y cada subárbol es una subexpresión cuya raíz es un operador. Para este caso se hace su debida implementación para modelar una expresión infija realizada por un usuario, que se almacenará y se calculará desde el árbol expresión de manera postfija. 
